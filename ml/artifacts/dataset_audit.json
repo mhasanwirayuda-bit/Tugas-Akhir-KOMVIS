@@ -1,0 +1,70 @@
+{
+  "dataset_dir": "C:\\xampp\\htdocs\\Tugas Akhir Komvis\\storage\\app\\datasets\\Lampung",
+  "total_classes": 20,
+  "classes": [
+    "a",
+    "ba",
+    "ca",
+    "da",
+    "ga",
+    "gha",
+    "ha",
+    "ja",
+    "ka",
+    "la",
+    "ma",
+    "na",
+    "nga",
+    "nya",
+    "pa",
+    "ra",
+    "sa",
+    "ta",
+    "wa",
+    "ya"
+  ],
+  "total_valid_images": 4996,
+  "corrupted_count": 0,
+  "corrupted_files": [],
+  "class_counts": {
+    "a": 252,
+    "ba": 250,
+    "ca": 251,
+    "da": 248,
+    "ga": 250,
+    "gha": 252,
+    "ha": 248,
+    "ja": 251,
+    "ka": 249,
+    "la": 248,
+    "ma": 250,
+    "na": 250,
+    "nga": 247,
+    "nya": 249,
+    "pa": 249,
+    "ra": 251,
+    "sa": 249,
+    "ta": 250,
+    "wa": 252,
+    "ya": 250
+  },
+  "min_class_count": 247,
+  "max_class_count": 252,
+  "image_sizes": {
+    "100x100": 4996
+  },
+  "image_modes": {
+    "RGB": 4996
+  },
+  "polarities": {
+    "light_bg_dark_ink": 4996
+  },
+  "mean_luminance_avg": 249.62,
+  "ink_ratio_min": 0.0084,
+  "ink_ratio_avg": 0.0347,
+  "exact_byte_duplicate_groups": 0,
+  "exact_pixel_duplicate_groups": 0,
+  "exact_pixel_duplicate_samples": [],
+  "cross_class_duplicate_groups": 0,
+  "cross_class_duplicate_samples": []
+}

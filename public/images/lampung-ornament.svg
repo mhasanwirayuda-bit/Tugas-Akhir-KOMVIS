@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 24" fill="none">
+  <path d="M0 12L10 2L20 12L10 22L0 12Z" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.35"/>
+  <path d="M20 12L30 2L40 12L30 22L20 12Z" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.35"/>
+  <path d="M40 12L50 2L60 12L50 22L40 12Z" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.35"/>
+  <path d="M60 12L70 2L80 12L70 22L60 12Z" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.35"/>
+  <path d="M80 12L90 2L100 12L90 22L80 12Z" stroke="#14B8A6" stroke-width="1.2" stroke-opacity="0.35"/>
+  <path d="M100 12L110 2L120 12L110 22L100 12Z" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.35"/>
+  <circle cx="10" cy="12" r="2" fill="#14B8A6" fill-opacity="0.35"/>
+  <circle cx="30" cy="12" r="2" fill="#D4AF37" fill-opacity="0.35"/>
+  <circle cx="50" cy="12" r="2" fill="#14B8A6" fill-opacity="0.35"/>
+  <circle cx="70" cy="12" r="2" fill="#D4AF37" fill-opacity="0.35"/>
+  <circle cx="90" cy="12" r="2" fill="#14B8A6" fill-opacity="0.35"/>
+  <circle cx="110" cy="12" r="2" fill="#D4AF37" fill-opacity="0.35"/>
+</svg>
